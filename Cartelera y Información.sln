@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37314.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cartelera y Información", "Cartelera y Información.csproj", "{138B6204-B6CF-4E38-8397-CFCAD14A3EE5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{138B6204-B6CF-4E38-8397-CFCAD14A3EE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{138B6204-B6CF-4E38-8397-CFCAD14A3EE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{138B6204-B6CF-4E38-8397-CFCAD14A3EE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{138B6204-B6CF-4E38-8397-CFCAD14A3EE5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F5989DB-5443-498D-903F-18B387B1E07B}
+	EndGlobalSection
+EndGlobal
